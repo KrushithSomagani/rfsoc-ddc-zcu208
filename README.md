@@ -2,15 +2,13 @@
 
 ## Overview
 
-This project implements a Digital Down Converter (DDC) on Xilinx Zynq UltraScale+ RFSoC ZCU208.
+This project implements a Digital Down Converter (DDC) on the Xilinx Zynq UltraScale+ RFSoC ZCU208 platform using Vivado IP cores and custom logic. The system captures RF signals using the on-chip RF ADC, performs frequency translation using a Direct Digital Synthesizer (DDS) and mixer, and analyzes the output using FFT.
 
-The system captures RF input using RF ADC and performs frequency translation using DDS and mixer.
-
-FFT is used to analyze the signal spectrum.
+The project demonstrates real-time RF signal acquisition, frequency conversion, and spectral analysis on FPGA hardware.
 
 ## Hardware Used
 
-Zynq UltraScale+ RFSoC ZCU208
+Zynq UltraScale+ RFSoC ZCU208,
 RF Signal Generator
 
 ## Software Used
@@ -20,10 +18,15 @@ MATLAB
 
 ## Features
 
-RF signal acquisition
-Digital down conversion
-FFT analysis
-Frequency detection
+RF signal acquisition using on-chip RF ADC
+
+Digital Down Conversion using DDS and mixer
+
+FFT-based frequency detection and spectrum analysis
+
+Peak frequency, magnitude, and phase estimation
+
+Hardware debugging using Integrated Logic Analyzer
 
 ## Block Diagrams
 
@@ -43,7 +46,16 @@ See screenshots folder.
 
 - This project is intended for educational and research purposes.
 
+## Future Improvements
+
+Add decimation stage to improve processing efficiency.
+
+Improve frequency resolution using higher FFT size.
+
+Add automated signal analysis using Python.
 
 ## Author
 
 KRUSHITH SOMAGANI
+Electronics and Communication Engineering
+
