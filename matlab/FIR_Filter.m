@@ -18,6 +18,7 @@ b=fir1(num_taps-1,f_normalized,kaiser(num_taps,beta));
 freqz(b,1,1024,Fs);
 gain=sum(b);
 title("FIR Lowpass filter");
+//obtained coefficients are written into a COE file
 coe_filename='lowpass_16BW.coe';
 fid=fopen(coe_filename,'W');
 fprintf(fid,'radix=16;\n');
