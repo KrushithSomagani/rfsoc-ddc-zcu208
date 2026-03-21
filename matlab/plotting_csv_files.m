@@ -1,0 +1,13 @@
+clc;
+close all;
+data = readmatrix('dds_output.csv');
+sinewave = data(:,1);
+FS=400e6;
+TS = 1/FS;
+t = (0: length (sinwave)-1) *TS;
+figure;
+plot(t*1e6, sinewave);
+Title ('DDS o/p waveform');
+Xlabel('Time');
+Ylabel('Amplitude');
+grid on;
